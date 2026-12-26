@@ -1,6 +1,6 @@
 ## Hi, I'm Nurul 👋
 
-MS Business Analytics student at **The University of Texas at Dallas** and data analytics intern at the
+MS Business Analytics student at **The University of Texas at Dallas** and former data analytics intern at the
 **Texas Department of State Health Services (DSHS)**. I like turning messy data into clear
 decisions.
 
@@ -17,4 +17,4 @@ decisions.
 Python (pandas) · SQL / MySQL · R (dplyr) · Alteryx · Streamlit · Data visualization
 
 ### 📫 Connect
-[LinkedIn](https://linkedin.com/in/nurul-chowdhury-ccp) · [Email](mailto:nurul.chowdhury@live.ca)
+[LinkedIn](https://linkedin.com/in/nurul-chowdhury-ccp) · [Email](mailto:nurul.chowdhury@live.ca) · [Website](https://nurul-chowdhury.github.io/)
